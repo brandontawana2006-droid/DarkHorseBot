@@ -1,5 +1,7 @@
 // Fake web port so Render is happy
 const http = require('http');
+http.createServer((req,res)=>{res.end('DarkHorseBot is Alive 🐎');}).listen(process.env.PORT || 3000);
+const http = require('http');
 const { default: makeWASocket, useMultiFileAuthState, DisconnectReason } = require('@whiskeysockets/baileys');
 const pino = require('pino');
 
